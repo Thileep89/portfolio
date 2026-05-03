@@ -1,0 +1,86 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  background: radial-gradient(ellipse at top, #1e1b4b 0%, #0a0a14 60%);
+}
+
+.hero-content {
+  max-width: 640px;
+}
+
+.hero-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a78bfa, #818cf8);
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  box-shadow: 0 0 30px rgba(167, 139, 250, 0.4);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0 0 0.5rem;
+  color: #f1f5f9;
+}
+
+.highlight {
+  color: #a78bfa;
+}
+
+.hero-tagline {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  margin: 0 0 1rem;
+  letter-spacing: 0.5px;
+}
+
+.hero-bio {
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-buttons button {
+  padding: 0.75rem 1.75rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #a78bfa;
+  color: white;
+  border: 2px solid #a78bfa;
+}
+
+.hero-buttons button:hover {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+  transform: translateY(-2px);
+}
+
+.hero-buttons button.outline {
+  background: transparent;
+  color: #a78bfa;
+}
+
+.hero-buttons button.outline:hover {
+  background: #a78bfa;
+  color: white;
+}
